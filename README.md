@@ -38,12 +38,12 @@ class Julian:
 
 **☁️ Cloud & Platform**
 
-<img src="https://skillicons.dev/icons?i=aws" height="28" align="center" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" />
 <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge" />
 <img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Infrastructure%20as%20Code-7B42BC?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Platform%20Engineering-0F766E?style=for-the-badge" />
+<br><br>
 
 **🔁 CI/CD & Observability**
 
@@ -51,10 +51,12 @@ class Julian:
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/JFrog%20Artifactory-40BE46?style=for-the-badge&logo=jfrog&logoColor=white" />
 <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" />
+<br><br>
 
 **💻 Languages**
 
 <img src="https://skillicons.dev/icons?i=python,js,java,html,css,react&perline=6" />
+<br><br>
 
 **🏅 Certifications**
 
@@ -105,19 +107,6 @@ Hack Weekly team project: a simple blog app.
 </td>
 </tr>
 </table>
-
-### 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=julianp15&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=julianp15&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img src="https://streak-stats.demolab.com?user=julianp15&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=julianp15&theme=tokyo-night&hide_border=true&area=true&radius=12" />
-
-</div>
 
 ---
 
