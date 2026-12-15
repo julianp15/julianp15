@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/Thomson%20Reuters-FF8000?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Minneapolis%E2%80%93St.%20Paul-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <a href="https://www.linkedin.com/in/julianpat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/julianpat"><img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge" /></a>
   <img src="https://komarev.com/ghpvc/?username=julianp15&style=for-the-badge&color=0e75b6&label=Profile+Views" />
 </p>
 
