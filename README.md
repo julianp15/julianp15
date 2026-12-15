@@ -85,6 +85,20 @@ Keyless auth via **GitHub OIDC**, least-privilege IAM scoped to `pr-preview-*`, 
 <tr>
 <td colspan="2" valign="top">
 
+#### 🪤 [Tripwire](https://github.com/julianp15/tripwire) &nbsp;<sub>☁️ platform engineering</sub>
+**Catches AWS infrastructure that drifted from its code, and resources nobody owns.** On a schedule it runs CloudFormation drift detection across every stack and checks required tags, then files a GitHub issue with a property-level diff (*in template* vs *in AWS now*). The issue closes itself once the drift is fixed.
+Read-only by design, parallel scans, no alert spam, runs as a Lambda or a keyless GitHub Action.
+
+![CloudFormation](https://img.shields.io/badge/CloudFormation%20Drift-FF4F8B?style=flat-square)
+![Lambda](https://img.shields.io/badge/Lambda%20%2B%20EventBridge-FF9900?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### 📍 [Reel Spots](https://github.com/julianp15/reel-spots) &nbsp;<sup>✨ newest</sup>
 Share a food reel from your iPhone and it lands as a pin on your own map. **Claude** reads the caption, looks at the cover
 picture or searches the web when the place isn't obvious, then geocodes it onto a searchable "places to try" map.
