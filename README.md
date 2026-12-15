@@ -99,6 +99,19 @@ Read-only by design, parallel scans, no alert spam, runs as a Lambda or a keyles
 <tr>
 <td colspan="2" valign="top">
 
+#### 📌 [Pinpoint](https://github.com/julianp15/pinpoint) &nbsp;<sub>🔐 supply-chain security</sub>
+**Finds and fixes supply-chain risks in GitHub Actions workflows.** Catches the patterns behind real CI compromises: actions pinned to hijackable tags (the 2025 `tj-actions` attack), script injection from PR titles, "pwn request" triggers and over-broad tokens. Grades each repo A–F, and `pinpoint fix` auto-pins every action to the exact commit SHA. SARIF output lands in GitHub's Security tab.
+
+![Security](https://img.shields.io/badge/Supply--chain%20security-B60205?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SARIF](https://img.shields.io/badge/SARIF-555?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### 📍 [Reel Spots](https://github.com/julianp15/reel-spots) &nbsp;<sup>✨ newest</sup>
 Share a food reel from your iPhone and it lands as a pin on your own map. **Claude** reads the caption, looks at the cover
 picture or searches the web when the place isn't obvious, then geocodes it onto a searchable "places to try" map.
