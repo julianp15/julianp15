@@ -70,7 +70,7 @@ class Julian:
 <tr>
 <td colspan="2" valign="top">
 
-#### 🪰 [Mayfly](https://github.com/julianp15/mayfly) &nbsp;<sub>⭐ newest</sub>
+#### 🪰 [Mayfly](https://github.com/julianp15/mayfly) &nbsp;<sub>☁️ platform engineering</sub>
 **Ephemeral AWS preview environments for every pull request.** Open a PR and GitHub Actions deploys an isolated Lambda + HTTP API stack, health-checks it and comments the live URL. Merge or close it and the stack is destroyed. A janitor sweeps anything stale.
 Keyless auth via **GitHub OIDC**, least-privilege IAM scoped to `pr-preview-*`, per-PR concurrency, fork-safe.
 
