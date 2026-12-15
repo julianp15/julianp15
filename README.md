@@ -38,11 +38,12 @@ class Julian:
 
 **☁️ Cloud & Platform**
 
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
-<img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/Infrastructure%20as%20Code-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-<img src="https://img.shields.io/badge/Platform%20Engineering-0F766E?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=aws" height="28" align="center" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Infrastructure%20as%20Code-7B42BC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Platform%20Engineering-0F766E?style=for-the-badge" />
 
 **🔁 CI/CD & Observability**
 
@@ -57,7 +58,7 @@ class Julian:
 
 **🏅 Certifications**
 
-<img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge" />
 
 </div>
 
