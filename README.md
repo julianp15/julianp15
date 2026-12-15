@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julian%20Patterson&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%E2%80%A2%20Python%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Data&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julian%20Patterson&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cloud%20Software%20Engineer%20%40%20Thomson%20Reuters&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Julian+%F0%9F%91%8B;Building+at+Thomson+Reuters;Based+in+Minneapolis%2C+MN+%F0%9F%8C%86;Automation+%E2%80%A2+Web+apps+%E2%80%A2+Data+notebooks" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Julian+%F0%9F%91%8B;Cloud+Software+Engineer+%40+Thomson+Reuters;AWS+%E2%80%A2+CI%2FCD+%E2%80%A2+Platform+Engineering;Python+all+day+%F0%9F%90%8D;Based+in+Minneapolis%E2%80%93St.+Paul+%F0%9F%8C%86" alt="Typing SVG" /></a>
 
 <p>
   <img src="https://img.shields.io/badge/Thomson%20Reuters-FF8000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Minneapolis%2C%20MN-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Minneapolis%E2%80%93St.%20Paul-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <a href="https://www.linkedin.com/in/julianpat"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=julianp15&style=for-the-badge&color=0e75b6&label=Profile+Views" />
 </p>
 
@@ -18,10 +19,12 @@
 
 ```python
 class Julian:
+    role     = "Cloud Software Engineer"
     company  = "Thomson Reuters"
-    location = "Minneapolis, MN"
-    builds   = ["automation bots", "web apps", "data notebooks", "AI tools"]
-    stack    = ["Python", "JavaScript", "Java", "HTML/CSS", "Jupyter"]
+    location = "Minneapolis–St. Paul, MN"
+    school   = "Carleton University"
+    focus    = ["AWS", "CI/CD", "Platform Engineering"]
+    stack    = ["Python", "JavaScript", "Java", "HTML/CSS"]
 
     def say_hi(self):
         return "Thanks for stopping by — let's build something!"
@@ -31,7 +34,7 @@ class Julian:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react,php,mysql,git,github,vscode&perline=11" />
+<img src="https://skillicons.dev/icons?i=aws,python,githubactions,docker,linux,bash,js,java,react,git,github,vscode&perline=12" />
 
 </div>
 
