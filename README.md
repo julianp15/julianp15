@@ -1,0 +1,101 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Julian%20Patterson&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%E2%80%A2%20Python%20%E2%80%A2%20JavaScript%20%E2%80%A2%20Data&descAlignY=58&descSize=18" width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Julian+%F0%9F%91%8B;Building+at+Thomson+Reuters;Based+in+Minneapolis%2C+MN+%F0%9F%8C%86;Automation+%E2%80%A2+Web+apps+%E2%80%A2+Data+notebooks" alt="Typing SVG" /></a>
+
+<p>
+  <img src="https://img.shields.io/badge/Thomson%20Reuters-FF8000?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Minneapolis%2C%20MN-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=julianp15&style=for-the-badge&color=0e75b6&label=Profile+Views" />
+</p>
+
+</div>
+
+---
+
+### 🧑‍💻 About me
+
+```python
+class Julian:
+    company  = "Thomson Reuters"
+    location = "Minneapolis, MN"
+    builds   = ["automation bots", "web apps", "data notebooks", "AI tools"]
+    stack    = ["Python", "JavaScript", "Java", "HTML/CSS", "Jupyter"]
+
+    def say_hi(self):
+        return "Thanks for stopping by — let's build something!"
+```
+
+### 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react,php,mysql,git,github,vscode&perline=11" />
+
+</div>
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📈 [Python Crypto Trading Bot](https://github.com/julianp15/Python-Crypto-Trading-Bot)
+Python bot that automates **ETH-USDC** trades on Coinbase Pro.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-222?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+#### 💼 [microSales](https://github.com/julianp15/microSales)
+A lightweight **sales CRM** built for microenterprises.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CRM](https://img.shields.io/badge/CRM-222?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚛️ [React Portfolio](https://github.com/julianp15/reactPortfolio)
+Personal portfolio site, iterated across [v1](https://github.com/julianp15/portfolioSite) → [v2](https://github.com/julianp15/portfoliositeV2) → React.
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+</td>
+<td width="50%" valign="top">
+
+#### 📝 [Simple Blog](https://github.com/julianp15/onyx-sal-blogv1)
+Hack Weekly team project: a simple blog app.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
+</table>
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=julianp15&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=12" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=julianp15&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<img src="https://streak-stats.demolab.com?user=julianp15&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=julianp15&theme=tokyo-night&hide_border=true&area=true&radius=12" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+
+</div>
