@@ -119,45 +119,6 @@ picture or searches the web when the place isn't obvious, then geocodes it onto 
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📈 [Python Crypto Trading Bot](https://github.com/julianp15/Python-Crypto-Trading-Bot)
-Python bot that automates **ETH-USDC** trades on Coinbase Pro.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-222?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-#### 💼 [microSales](https://github.com/julianp15/microSales)
-A lightweight **sales CRM** built for microenterprises.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![CRM](https://img.shields.io/badge/CRM-222?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### ⚛️ [React Portfolio](https://github.com/julianp15/reactPortfolio)
-Personal portfolio site, iterated across [v1](https://github.com/julianp15/portfolioSite) → [v2](https://github.com/julianp15/portfoliositeV2) → React.
-
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-</td>
-<td width="50%" valign="top">
-
-#### 📝 [Simple Blog](https://github.com/julianp15/onyx-sal-blogv1)
-Hack Weekly team project: a simple blog app.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</td>
-</tr>
 </table>
 
 ---
