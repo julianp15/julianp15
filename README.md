@@ -70,6 +70,21 @@ class Julian:
 <tr>
 <td colspan="2" valign="top">
 
+#### 🪰 [Mayfly](https://github.com/julianp15/mayfly) &nbsp;<sub>⭐ newest</sub>
+**Ephemeral AWS preview environments for every pull request.** Open a PR and GitHub Actions deploys an isolated Lambda + HTTP API stack, health-checks it and comments the live URL. Merge or close it and the stack is destroyed. A janitor sweeps anything stale.
+Keyless auth via **GitHub OIDC**, least-privilege IAM scoped to `pr-preview-*`, per-PR concurrency, fork-safe.
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square)
+![CloudFormation](https://img.shields.io/badge/CloudFormation%20%2F%20SAM-FF4F8B?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### 📍 [Reel Spots](https://github.com/julianp15/reel-spots) &nbsp;<sup>✨ newest</sup>
 Share a food reel from your iPhone and it lands as a pin on your own map. **Claude** reads the caption, looks at the cover
 picture or searches the web when the place isn't obvious, then geocodes it onto a searchable "places to try" map.
