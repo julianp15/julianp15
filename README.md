@@ -23,8 +23,10 @@ class Julian:
     company  = "Thomson Reuters"
     location = "Minneapolis–St. Paul, MN"
     school   = "Carleton University"
-    focus    = ["AWS", "CI/CD", "Platform Engineering"]
+    focus    = ["AWS", "CI/CD", "Platform Engineering", "Infrastructure as Code"]
+    tools    = ["Lambda", "CloudFormation", "GitHub", "Artifactory", "Datadog"]
     stack    = ["Python", "JavaScript", "Java", "HTML/CSS"]
+    certs    = ["AWS Certified Cloud Practitioner"]
 
     def say_hi(self):
         return "Thanks for stopping by — let's build something!"
@@ -34,7 +36,28 @@ class Julian:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,python,githubactions,docker,linux,bash,js,java,react,git,github,vscode&perline=12" />
+**☁️ Cloud & Platform**
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
+<img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Infrastructure%20as%20Code-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+<img src="https://img.shields.io/badge/Platform%20Engineering-0F766E?style=for-the-badge&logo=kubernetes&logoColor=white" />
+
+**🔁 CI/CD & Observability**
+
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/JFrog%20Artifactory-40BE46?style=for-the-badge&logo=jfrog&logoColor=white" />
+<img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" />
+
+**💻 Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,react&perline=6" />
+
+**🏅 Certifications**
+
+<img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 
 </div>
 
