@@ -68,6 +68,29 @@ class Julian:
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 📍 [Reel Spots](https://github.com/julianp15/reel-spots) &nbsp;<sup>✨ newest</sup>
+Share a food reel from your iPhone and it lands as a pin on your own map. **Claude** reads the caption, looks at the cover
+picture or searches the web when the place isn't obvious, then geocodes it onto a searchable "places to try" map.
+
+<a href="https://github.com/julianp15/reel-spots">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/julianp15/reel-spots/main/docs/screenshot-dark.png">
+  <img alt="Reel Spots map with saved restaurants grouped by city" src="https://raw.githubusercontent.com/julianp15/reel-spots/main/docs/screenshot-light.png" width="100%">
+</picture>
+</a>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 📈 [Python Crypto Trading Bot](https://github.com/julianp15/Python-Crypto-Trading-Bot)
